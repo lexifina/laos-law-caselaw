@@ -1,0 +1,1 @@
+Built by Lexifina's lacaselaw scripts: ocr_pages.py takes the judgment pages' image files from Internet Archive copies of peoplecourt.gov.la and reads them with Tesseract (lao); build.py writes one file and one commit per judgment in date order. The family case is not fetched.

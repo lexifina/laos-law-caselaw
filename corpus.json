@@ -1,0 +1,11 @@
+{
+  "path": "laos/national/caselaw",
+  "name": "Laos: case law",
+  "language": "lo",
+  "kind": "judgments",
+  "history": "in-force",
+  "in_force_trailer": "In-force",
+  "corpus": "la/national/caselaw",
+  "coverage": "6 of the 7 judgments the People's Supreme Court published online (2010), read by OCR",
+  "record_note": "Court decisions, not laws; text read by OCR from page images. Published by Lexifina for free, non-commercial public access, with the source named."
+}
